@@ -21,3 +21,5 @@
 - Ở task.json sửa command
 
 Thay _D:\\Document\\_ thành _%Chỗ_giải_nén%\\_
+
+K làm đc ăn cốc
